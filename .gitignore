@@ -1,6 +1,10 @@
+# Kredensial lokal (salin dari config.example.h)
+config.h
+
 # Build Arduino / editor
 build/
 .vscode/
 *.bin
 *.elf
 Thumbs.db
+Desktop.ini

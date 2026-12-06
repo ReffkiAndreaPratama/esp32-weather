@@ -9,6 +9,8 @@
 //
 //  Wiring BME280 (I2C):
 //    VIN -> 3V3, GND -> GND, SDA -> GPIO21, SCL -> GPIO22
+//
+//  Setup: salin config.example.h menjadi config.h lalu isi.
 // ============================================================
 
 #include <WiFi.h>
@@ -17,19 +19,7 @@
 #include <Adafruit_Sensor.h>
 #include <Adafruit_BME280.h>
 
-// ---------- konfigurasi ----------
-#define WIFI_SSID "ISI_SSID_WIFI"
-#define WIFI_PASS "ISI_PASSWORD_WIFI"
-
-#define HUB_HOST "192.168.1.36"   // PC yang menjalankan iot-hub
-#define HUB_PORT 8745
-#define SENSOR_ID "cuaca-dalam"   // id sensor di hub
-
-#define I2C_SDA 21
-#define I2C_SCL 22
-#define BME_ADDR 0x76             // 0x77 jika alamat berbeda
-
-#define READ_INTERVAL_MS 60000UL  // kirim tiap 60 detik
+#include "config.h"
 
 // ---------- state ----------
 Adafruit_BME280 bme;
